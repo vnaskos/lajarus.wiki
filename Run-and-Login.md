@@ -14,8 +14,8 @@ To interact with the server API directly it is recommended to use **POSTMAN** (c
 ###1. Requests login
 Perform **POST** at **/auth** providing the user credentials in **JSON** format
 >{
->    "username": "admin",
->    "password": "admin"
+>    "username": "user1",
+>    "password": "pass1"
 >}
 
 ###2. Get the token
