@@ -15,6 +15,8 @@ _6.	Heroes Stats & Profiles (Work still in progress)_
 
 [Destroyer Male](https://drive.google.com/open?id=0By868Oy12y_mSDcxOE5FZFl3VEwxQmFCOGZMbjMzbjlGN044)
 
+[Mage Male](https://drive.google.com/open?id=0By868Oy12y_mcjhuZkR3ZFJwZTlwUDNUbmVoQjZWWnhMX2RJ)
+
 [Necromancer Male](https://drive.google.com/open?id=0By868Oy12y_mbENVSFNERS00bkNERVI4cWNNVmRfMU16OGxv)
                                                                
       
