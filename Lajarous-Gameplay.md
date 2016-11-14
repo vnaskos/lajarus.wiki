@@ -17,6 +17,10 @@ _6.	Heroes Stats & Profiles (Work still in progress)_
 
 [Mage Male](https://drive.google.com/open?id=0By868Oy12y_mcjhuZkR3ZFJwZTlwUDNUbmVoQjZWWnhMX2RJ)
 
+[Sorcerer Male](https://drive.google.com/open?id=0By868Oy12y_mNHBKMHBwN21fZzdtRS1uZS1OdE41a0NKWTNJ)
+
+[Priest Male](https://drive.google.com/open?id=0By868Oy12y_mWDZGaFNQMVlRRzVaMmxSNVE3QWVzU29Vam1R)
+
 [Necromancer Male](https://drive.google.com/open?id=0By868Oy12y_mbENVSFNERS00bkNERVI4cWNNVmRfMU16OGxv)
                                                                
       
