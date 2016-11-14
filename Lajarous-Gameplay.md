@@ -1,4 +1,4 @@
-![](https://drive.google.com/open?id=0By868Oy12y_mcjhuZkR3ZFJwZTlwUDNUbmVoQjZWWnhMX2RJ)
+[https://drive.google.com/open?id=0By868Oy12y_mcjhuZkR3ZFJwZTlwUDNUbmVoQjZWWnhMX2RJ](https://drive.google.com/open?id=0By868Oy12y_mcjhuZkR3ZFJwZTlwUDNUbmVoQjZWWnhMX2RJ)
 _1.	Heroes_
 _2.	Map_
 _3.	Quests_
