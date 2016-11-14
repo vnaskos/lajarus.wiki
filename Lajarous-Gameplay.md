@@ -1,4 +1,3 @@
-[https://drive.google.com/open?id=0By868Oy12y_mcjhuZkR3ZFJwZTlwUDNUbmVoQjZWWnhMX2RJ](https://drive.google.com/open?id=0By868Oy12y_mcjhuZkR3ZFJwZTlwUDNUbmVoQjZWWnhMX2RJ)
 _1.	Heroes_
 _2.	Map_
 _3.	Quests_
@@ -8,16 +7,21 @@ _6.	Heroes Stats & Profiles (Work still in progress)_
 
 **Heroes**
 
-         Warrior                                                       Barbarian
-            
+         Warrior  "https://drive.google.com/open?id=0By868Oy12y_meFBhUEt2REIzV3JkZHppZ18tOVJHZ0plTXpF"                                                     
+         
+         Barbarian            
 
-         Mage                                                          Sorcerer
-             
+         Mage                                                         
+      
+         Sorcerer             
                                          
-         Paladin                                                       Destroyer 
-                     
+         Paladin                                              
 
-         Priest                                                        Nercomancer
+         Destroyer 
+                     
+         Priest                                             
+
+         Nercomancer
        
 
 
