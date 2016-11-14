@@ -7,7 +7,7 @@ _6.	Heroes Stats & Profiles (Work still in progress)_
 
 **Heroes**
 
-         Warrior  "[Warrior Male](https://drive.google.com/open?id=0By868Oy12y_meFBhUEt2REIzV3JkZHppZ18tOVJHZ0plTXpF)"                                                     
+         Warrior  [Warrior Male](https://drive.google.com/open?id=0By868Oy12y_meFBhUEt2REIzV3JkZHppZ18tOVJHZ0plTXpF)                                                     
          
          Barbarian            
 
