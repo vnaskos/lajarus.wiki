@@ -1,1 +1,0 @@
-![](file:///C:/Users/Vavouraz/Desktop/Paladin%20Male.jpg)
