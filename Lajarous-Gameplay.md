@@ -6,23 +6,27 @@ _5.	Online Battles (PVP)_
 _6.	Heroes Stats & Profiles (Work still in progress)_
 
 **Heroes**
-
-         Warrior  
+    
 [Warrior Male](https://drive.google.com/open?id=0By868Oy12y_meFBhUEt2REIzV3JkZHppZ18tOVJHZ0plTXpF)                                                     
          
-         Barbarian            
+[Barbarian Male](https://drive.google.com/open?id=0By868Oy12y_mZ21DT2RDVk5FSjV6WHBzbmh3clpJM3FvN01v)  
 
-         Mage                                                         
+[Paladin Male](https://drive.google.com/open?id=0By868Oy12y_mQWJlR0ZhcDJtbHowMGNQVGNmQnRpVFd6QXc4)               
+
+[Destroyer Male](https://drive.google.com/open?id=0By868Oy12y_mSDcxOE5FZFl3VEwxQmFCOGZMbjMzbjlGN044)
+
+[Necromancer Male](https://drive.google.com/open?id=0By868Oy12y_mbENVSFNERS00bkNERVI4cWNNVmRfMU16OGxv)
+                                                               
       
-         Sorcerer             
+                    
                                          
-         Paladin                                              
+                                                     
 
-         Destroyer 
+        
                      
-         Priest                                             
+                                                   
 
-         Nercomancer
+       
        
 
 
