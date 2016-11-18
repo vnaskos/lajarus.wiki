@@ -1,11 +1,11 @@
-Login - Get Token
+###Login - Get Token
 POST /auth/login
 
-Refresh Token
+###Refresh Token
 GET /auth/refresh
 
-Register
+####Register
 POST /auth/register
 
-Get current user details
+###Get current user details
 GET /user
