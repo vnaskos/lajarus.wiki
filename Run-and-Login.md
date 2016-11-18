@@ -12,10 +12,10 @@ To use the server API the user has to login.
 To interact with the server API directly it is recommended to use **POSTMAN** (chrome extension)
 
 ###1. Requests login
-Perform **POST** at **/auth** providing the user credentials in **JSON** format
+Perform **POST** at **/auth/login** providing the user credentials in **JSON** format
 >{
->    "username": "user1",
->    "password": "pass1"
+>    "username": "admin",
+>    "password": "admin"
 >}
 
 ###2. Get the token
