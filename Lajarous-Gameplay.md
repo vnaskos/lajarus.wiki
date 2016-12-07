@@ -21,6 +21,8 @@ _6.	Heroes Stats & Profiles (Work still in progress)_
 
 [Destroyer Male](https://drive.google.com/open?id=0By868Oy12y_mSDcxOE5FZFl3VEwxQmFCOGZMbjMzbjlGN044)
 
+[Female Destroyer](https://drive.google.com/open?id=0BxwwXLC6oS03SElmQWJJZE9CcjQ)
+
 [Mage Male](https://drive.google.com/open?id=0By868Oy12y_mcjhuZkR3ZFJwZTlwUDNUbmVoQjZWWnhMX2RJ)
 
 [Sorcerer Male](https://drive.google.com/open?id=0By868Oy12y_mNHBKMHBwN21fZzdtRS1uZS1OdE41a0NKWTNJ)
