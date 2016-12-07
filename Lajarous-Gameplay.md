@@ -7,11 +7,17 @@ _6.	Heroes Stats & Profiles (Work still in progress)_
 
 **Heroes**
     
-[Warrior Male](https://drive.google.com/open?id=0By868Oy12y_meFBhUEt2REIzV3JkZHppZ18tOVJHZ0plTXpF)                                                     
+[Warrior Male](https://drive.google.com/open?id=0By868Oy12y_meFBhUEt2REIzV3JkZHppZ18tOVJHZ0plTXpF)      
+
+[Warrior Female](https://drive.google.com/open?id=0BxwwXLC6oS03X1ZFaGRrRk9ySlE)                                               
          
 [Barbarian Male](https://drive.google.com/open?id=0By868Oy12y_mZ21DT2RDVk5FSjV6WHBzbmh3clpJM3FvN01v)  
 
+[Barbarian Female](https://drive.google.com/open?id=0BxwwXLC6oS03UldEU3FGZzQ3d0U)
+
 [Paladin Male](https://drive.google.com/open?id=0By868Oy12y_mQWJlR0ZhcDJtbHowMGNQVGNmQnRpVFd6QXc4)               
+
+[Paladin Female](https://drive.google.com/open?id=0BxwwXLC6oS03M01JODRFd2NNdjA)
 
 [Destroyer Male](https://drive.google.com/open?id=0By868Oy12y_mSDcxOE5FZFl3VEwxQmFCOGZMbjMzbjlGN044)
 
